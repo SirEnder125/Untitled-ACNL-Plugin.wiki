@@ -34,6 +34,6 @@ and input the amount of gem apples you would like! :)
 The same strategy can be used to get other values,
 such as rare fragments, etc. You can also use this
 on any other 3ds game. (Careful, some values are
-encrypted!) Feel free to make a github issue here:
-https://github.com/SirEnder125/Untitled-ACNL-Plugin/issues
+encrypted!) Feel free to make a github issue [here](
+https://github.com/SirEnder125/Untitled-ACNL-Plugin/issues)
 if you do not understand something. :)
