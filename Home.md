@@ -1,8 +1,8 @@
 # How to create Action Replay codes (cheats >:))
 ## You will need:
-CTRPF Blank Plugin (or a CTRPF plugin for the game you want to hack)
-A working hacked (o/n)3ds/2ds
-A game you would like to hack (In this case, TKCD!)
+* CTRPF Blank Plugin (or a CTRPF plugin for the game you want to hack)
+* A working hacked (o/n)3ds/2ds
+* A game you would like to hack (In this case, TKCD!)
 
 ## Careful! Doing something to the wrong address could result in corrupted savegames!!
 
