@@ -2,7 +2,7 @@
 ## You will need:
 * CTRPF Blank Plugin (or a CTRPF plugin for the game you want to hack)
 * A working (O/N)3ds/2ds with [Luma CFW](https://github.com/Nanquitas/Luma3ds/releases).
-* A game you would like to hack (In this case, TKCD!)
+* A game you would like to hack (In this case, Team Kirby Clash Deluxe!)
 
 ## Careful! Doing something to the wrong address could result in corrupted savegames!!
 
